@@ -1,5 +1,5 @@
+// Only drafts are excluded at build time. Future-dated posts are built too and
+// hidden client-side by date (see BaseLayout.astro) unless PUBLIC_PREVIEW=true.
 export function isPublished(data: { draft?: boolean }): boolean {
-  if (data.draft) return false;
-  if (import.meta.env.PUBLIC_PREVIEW === 'true') return true;
-  return true;
+  return !data.draft;
 }

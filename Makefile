@@ -12,17 +12,17 @@ help:
 	@echo "Usage: make <target>"
 	@echo ""
 	@echo "Targets:"
-	@echo "  help      Show this help"
-	@echo "  dev       Start Astro dev server"
+	@echo "  help          Show this help"
+	@echo "  dev           Start Astro dev server"
 	@echo "  build         Build site for production (output: dist/)"
-	@echo "  preview       Preview production build locally"
-	@echo "  preview-build Build with PUBLIC_PREVIEW=true (shows future posts)"
-	@echo "  clean     Remove dist/ and node_modules/.astro"
-	@echo "  install   Install dependencies"
-	@echo "  lint      Check for Astro issues"
-	@echo "  format    Format code with Prettier (if configured)"
-	@echo "  typo      Preview typographic fixes (dry-run)"
-	@echo "  typo-fix  Apply typographic fixes in-place (with .bak backup)"
+	@echo "  preview       Serve the existing dist/ build locally (run build first)"
+	@echo "  preview-build Build with PUBLIC_PREVIEW=true (shows future-dated posts) and serve it"
+	@echo "  clean         Remove dist/ and node_modules/.astro"
+	@echo "  install       Install dependencies"
+	@echo "  lint          Check for Astro issues"
+	@echo "  format        Format code with Prettier (if configured)"
+	@echo "  typo          Preview typographic fixes (dry-run)"
+	@echo "  typo-fix      Apply typographic fixes in-place (with .bak backup)"
 
 dev:
 	npm run dev
@@ -35,6 +35,7 @@ preview:
 
 preview-build:
 	PUBLIC_PREVIEW=true npm run build
+	npm run preview
 
 clean:
 	rm -rf dist .astro node_modules/.astro
