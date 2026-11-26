@@ -1,5 +1,5 @@
 ---
-title: "Una factura en la que ya no se puede confiar: por qué firmar ISDOC y cómo ayudarse desde el navegador"
+title: "Una factura en la que ya no se puede confiar: cómo firmar y verificar ISDOC directamente en el navegador"
 description: "Hoy la IA falsifica de forma convincente casi cualquier cosa en cuestión de segundos, facturas incluidas. La firma electrónica de ISDOC, el estándar checo de facturación electrónica, es la respuesta que existe desde hace años. Cómo nació isdoc.80.cz, un visor y firmador de ISDOC."
 locale: "es"
 categories: ["Standards & Society", "AI"]

@@ -1,5 +1,5 @@
 ---
-title: "Faktura, které už nejde věřit: proč podepisovat ISDOC a jak si s tím pomoct v prohlížeči"
+title: "Faktura, které už nejde věřit: jak ji podepsat a ověřit ISDOC přímo v prohlížeči"
 description: "AI dnes během chvíle věrohodně zfalšuje skoro cokoli, včetně faktury. Elektronický podpis ISDOC je odpověď, která existuje už roky. Vyprávění o tom, jak vznikl prohlížeč a podepisovač ISDOC isdoc.80.cz."
 locale: "cs"
 categories: ["Standards & Society", "AI"]

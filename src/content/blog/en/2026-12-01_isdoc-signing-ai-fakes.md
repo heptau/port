@@ -1,5 +1,5 @@
 ---
-title: "An invoice you can no longer trust: why you should sign ISDOC, and how to do it in the browser"
+title: "An invoice you can no longer trust: how to sign and verify ISDOC right in the browser"
 description: "AI can now convincingly fake almost anything in seconds, invoices included. The ISDOC electronic signature is an answer that has existed for years. The story of how the ISDOC viewer and signer isdoc.80.cz came to be."
 locale: "en"
 categories: ["Standards & Society", "AI"]

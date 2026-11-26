@@ -1,5 +1,5 @@
 ---
-title: "Faturas em que já não se pode confiar: porquê assinar ISDOC e como o fazer no navegador"
+title: "Faturas em que já não se pode confiar: como assinar e verificar ISDOC diretamente no navegador"
 description: "Hoje a IA falsifica de forma convincente quase tudo em poucos instantes, faturas incluídas. A assinatura eletrónica de ISDOC é uma resposta que existe há anos. A história de como nasceu o visualizador e assinador de ISDOC isdoc.80.cz."
 locale: "pt"
 categories: ["Standards & Society", "AI"]

@@ -1,5 +1,5 @@
 ---
-title: "Rechnungen, denen man nicht mehr trauen kann: warum man ISDOC signieren sollte und wie der Browser dabei hilft"
+title: "Rechnungen, denen man nicht mehr trauen kann: ISDOC direkt im Browser signieren und prüfen"
 description: "KI fälscht heute in Sekunden täuschend echt fast alles, auch Rechnungen. Die elektronische Signatur bei ISDOC, dem tschechischen Standard für E-Rechnungen, ist die Antwort, die es schon seit Jahren gibt. Die Geschichte von isdoc.80.cz, einem Viewer und Signierer für ISDOC."
 locale: "de"
 categories: ["Standards & Society", "AI"]
