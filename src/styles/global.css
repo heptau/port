@@ -553,6 +553,13 @@ article img {
 	border: 1px solid var(--border);
 }
 
+/* Screenshots (.webp) already include their own margin and shadow. */
+article img[src$='.webp'] {
+	margin: 0;
+	border: none;
+	border-radius: 0;
+}
+
 article blockquote {
 	border-left: 3px solid var(--accent);
 	padding: 0.75rem 1rem;
