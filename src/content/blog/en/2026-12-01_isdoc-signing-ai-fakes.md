@@ -40,7 +40,7 @@ Today I have capable AI helpers who turn “I’d like to do that someday” int
 
 It’s a **PWA**. You can use it right on the web, or install it on your computer through the browser and then it works offline too. Files are never uploaded anywhere; everything happens on your device.
 
-![The ISDOC viewer at isdoc.80.cz: green notices for a valid document and a valid signature, invoice appearance and QR payment options, and the invoice preview](/images/2026-12-01_isdoc-viewer.webp)
+![The ISDOC viewer at isdoc.80.cz: green notices for a valid document and a valid signature, invoice appearance and QR payment options, and the invoice preview](/images/2026-12-01_isdoc-viewer.webp)
 
 Currently it can:
 

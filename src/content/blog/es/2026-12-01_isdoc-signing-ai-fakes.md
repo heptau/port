@@ -40,7 +40,7 @@ Hoy tengo a mano asistentes de IA capaces, que convierten el «algún día me g
 
 Es una **aplicación PWA**. Puedes usarla directamente en la web o instalarla en tu ordenador desde el navegador, y entonces funciona también sin conexión. Los archivos no se suben a ninguna parte: todo ocurre en tu dispositivo.
 
-![El visor ISDOC en isdoc.80.cz: avisos verdes de documento válido y firma válida, opciones de aspecto de la factura y de pago QR, y la vista previa de la factura](/images/2026-12-01_isdoc-viewer.webp)
+![El visor ISDOC en isdoc.80.cz: avisos verdes de documento válido y firma válida, opciones de aspecto de la factura y de pago QR, y la vista previa de la factura](/images/2026-12-01_isdoc-viewer.webp)
 
 Actualmente puede:
 

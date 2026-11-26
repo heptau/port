@@ -67,7 +67,7 @@ Neste momento a IA não é mais burra. Está apenas cortada de uma parte do mun
 
 Um exemplo concreto do Sledovna: num documento parlamentar sobre substâncias que causam dependência tive de escrever no artigo que as páginas oficiais de vários países (por exemplo, a americana DEA ou o Federal Register) bloqueiam a leitura automática e que a Agência da União Europeia sobre Drogas (EUDA) proíbe expressamente a utilização do conteúdo para IA, pelo que a situação em cada país está documentada apenas em parte e a partir de fontes mais gerais. É isso o preço. Não é que a IA não saiba pesquisar. Mas alguém fechou-lhe uma parte do mundo e ela tem de o admitir.
 
-É assim que essa admissão se vê na prática. Num projeto de lei do Senado que tornaria o homicídio imprescritível, o Sledovna teve de acrescentar uma atualização depois da publicação: a versão anterior do artigo atribuía à posição do Governo objeções concretas que não foi possível verificar com as fontes disponíveis, pelo que foram retiradas e o artigo di-lo abertamente. (A captura de ecrã está em checo.)
+É assim que essa admissão se vê na prática. Num projeto de lei do Senado que tornaria o homicídio imprescritível, o Sledovna teve de acrescentar uma atualização depois da publicação: a versão anterior do artigo atribuía à posição do Governo objeções concretas que não foi possível verificar com as fontes disponíveis, pelo que foram retiradas e o artigo di-lo abertamente. (A captura de ecrã está em checo.)
 
 ![Sledovna.cz: atualização de um artigo sobre um projeto de lei do Senado, que explica que objeções do Governo não verificadas foram retiradas](/images/2026-11-02_sledovna.webp)
 

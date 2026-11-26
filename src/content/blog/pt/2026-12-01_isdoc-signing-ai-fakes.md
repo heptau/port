@@ -40,7 +40,7 @@ Hoje tenho à mão assistentes de IA capazes, que transformam o «um dia gostav
 
 É uma **aplicação PWA**. Pode usá-la diretamente na web ou instalá-la no computador através do navegador, e então funciona também sem internet. Os ficheiros não são enviados para lado nenhum, tudo se passa no seu dispositivo.
 
-![O visualizador ISDOC em isdoc.80.cz: avisos verdes de documento válido e assinatura válida, opções de aspeto da fatura e de pagamento QR, e a pré-visualização da fatura](/images/2026-12-01_isdoc-viewer.webp)
+![O visualizador ISDOC em isdoc.80.cz: avisos verdes de documento válido e assinatura válida, opções de aspeto da fatura e de pagamento QR, e a pré-visualização da fatura](/images/2026-12-01_isdoc-viewer.webp)
 
 Atualmente consegue:
 

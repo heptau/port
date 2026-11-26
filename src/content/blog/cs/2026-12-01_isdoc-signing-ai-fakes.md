@@ -40,7 +40,7 @@ Dnes mám k ruce schopné AI pomocníky, kteří z „jednou bych si to rád u
 
 Je to **PWA aplikace**. Můžete ji používat rovnou na webu, nebo si ji přes prohlížeč nainstalovat do počítače a pak funguje i bez internetu. Soubory se nikam nenahrávají, všechno se děje ve vašem zařízení.
 
-![ISDOC prohlížeč na isdoc.80.cz: zelené hlášení o validitě dokumentu a platném podpisu, volby vzhledu faktury a QR plateb a náhled faktury](/images/2026-12-01_isdoc-viewer.webp)
+![ISDOC prohlížeč na isdoc.80.cz: zelené hlášení o validitě dokumentu a platném podpisu, volby vzhledu faktury a QR plateb a náhled faktury](/images/2026-12-01_isdoc-viewer.webp)
 
 Aktuálně umí:
 
