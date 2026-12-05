@@ -50,13 +50,13 @@ format:
 	npx prettier --write .
 
 typo:
-	@for lang in cs en de es pt; do \
+	@for lang in cs en de es pt fr; do \
 		echo "── $$lang ──────────────────────────"; \
 		typolima --lang $$lang --recursive --dry-run --diff src/content/blog/$$lang/; \
 	done
 
 typo-fix:
-	@for lang in cs en de es pt; do \
+	@for lang in cs en de es pt fr; do \
 		echo "── $$lang ──────────────────────────"; \
 		i=0; \
 		while [ $$i -lt 5 ] && typolima --lang $$lang --recursive --in-place src/content/blog/$$lang/ | grep -q '^Fixed: '; do \

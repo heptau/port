@@ -8,10 +8,10 @@ import { getCollection } from 'astro:content';
 import { isPublished } from '../../utils/published';
 import { CATEGORIES, categorySlug, categoryDisplay } from '../../utils/categories';
 
-const LOCALES = ['en', 'cs', 'es', 'de', 'pt'] as const;
+const LOCALES = ['en', 'cs', 'es', 'de', 'pt', 'fr'] as const;
 
 export async function getStaticPaths() {
-	const locales = ['cs', 'es', 'de', 'pt'];
+	const locales = ['cs', 'es', 'de', 'pt', 'fr'];
 	const allPages: { params: { locale: string; path?: string }; props: Record<string, unknown> }[] = [];
 
 	for (const locale of locales) {
@@ -33,7 +33,7 @@ export async function getStaticPaths() {
 const { locale, path } = Astro.params as { locale: string; path?: string };
 const { pageType, slug, category } = Astro.props as Record<string, unknown>;
 
-const LABELS: Record<string, string> = { cs: 'Kategorie', es: 'Categoría', de: 'Kategorie', pt: 'Categoria' };
+const LABELS: Record<string, string> = { cs: 'Kategorie', es: 'Categoría', de: 'Kategorie', pt: 'Categoria', fr: 'Catégorie' };
 
 const allPosts = await getCollection('blog', ({ data }) => data.locale === locale && isPublished(data));
 allPosts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
@@ -43,7 +43,7 @@ function localePath(l: string, cat?: string): string {
 	return cat ? `/${l}/${cat}` : `/${l}`;
 }
 
-const langPaths: Record<string, string> = { en: '/', cs: '/cs', es: '/es', de: '/de', pt: '/pt' };
+const langPaths: Record<string, string> = { en: '/', cs: '/cs', es: '/es', de: '/de', pt: '/pt', fr: '/fr' };
 let currentPost: (typeof allPosts)[number] | undefined;
 
 if (pageType === 'category') {
@@ -70,7 +70,7 @@ if (pageType === 'category') {
 	}
 }
 
-const langProps = { enPath: langPaths.en, csPath: langPaths.cs, esPath: langPaths.es, dePath: langPaths.de, ptPath: langPaths.pt };
+const langProps = { enPath: langPaths.en, csPath: langPaths.cs, esPath: langPaths.es, dePath: langPaths.de, ptPath: langPaths.pt, frPath: langPaths.fr };
 const canonical = pageType === 'post' && currentPost?.data.canonical;
 ---
 

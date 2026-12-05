@@ -13,15 +13,16 @@ export interface Props {
 	esPath?: string;
 	dePath?: string;
 	ptPath?: string;
+	frPath?: string;
 }
 
-const { title, description, locale = 'en', canonical, image, enPath, csPath, esPath, dePath, ptPath } = Astro.props;
+const { title, description, locale = 'en', canonical, image, enPath, csPath, esPath, dePath, ptPath, frPath } = Astro.props;
 
-const allLocales = ['en', 'cs', 'es', 'de', 'pt'] as const;
-const langPaths: Record<string, string | undefined> = { en: enPath, cs: csPath, es: esPath, de: dePath, pt: ptPath };
+const allLocales = ['en', 'cs', 'es', 'de', 'pt', 'fr'] as const;
+const langPaths: Record<string, string | undefined> = { en: enPath, cs: csPath, es: esPath, de: dePath, pt: ptPath, fr: frPath };
 
-const FLAGS: Record<string, string> = { en: '🇬🇧', cs: '🇨🇿', es: '🇪🇸', de: '🇩🇪', pt: '🇵🇹' };
-const LANG_LABELS: Record<string, string> = { en: 'English', cs: 'Čeština', es: 'Español', de: 'Deutsch', pt: 'Português' };
+const FLAGS: Record<string, string> = { en: '🇬🇧', cs: '🇨🇿', es: '🇪🇸', de: '🇩🇪', pt: '🇵🇹', fr: '🇫🇷' };
+const LANG_LABELS: Record<string, string> = { en: 'English', cs: 'Čeština', es: 'Español', de: 'Deutsch', pt: 'Português', fr: 'Français' };
 const THEME_LABELS: Record<string, string> = { auto: '🖥️ Auto', light: '☀️ Light', dark: '🌙 Dark' };
 const NAV_TOOLTIPS: Record<string, { home: string; categories: string; theme: string; language: string }> = {
 	en: { home: 'Home',    categories: 'Categories', theme: 'Theme',        language: 'Language' },
@@ -29,6 +30,7 @@ const NAV_TOOLTIPS: Record<string, { home: string; categories: string; theme: st
 	es: { home: 'Inicio', categories: 'Categorías', theme: 'Apariencia',   language: 'Idioma'   },
 	de: { home: 'Start',  categories: 'Kategorien', theme: 'Erscheinungsbild', language: 'Sprache' },
 	pt: { home: 'Início', categories: 'Categorias', theme: 'Aparência',    language: 'Idioma'   },
+	fr: { home: 'Accueil', categories: 'Catégories', theme: 'Apparence', language: 'Langue' },
 };
 const tt = NAV_TOOLTIPS[locale] ?? NAV_TOOLTIPS.en;
 
@@ -52,6 +54,10 @@ const FOOTER_LABELS: Record<string, { by: string; aiNote: string }> = {
 	pt: {
 		by: 'Autor:',
 		aiNote: 'Ferramentas de IA ajudaram pelo caminho — pesquisa, redação, revisão e tradução para os outros idiomas — mas o tema, a experiência e a última palavra são meus.',
+	},
+	fr: {
+		by: 'Auteur :',
+		aiNote: 'Des outils d’IA m’ont aidé en chemin — recherche, rédaction, relecture et traduction vers les autres langues — mais le sujet, l’expérience et le dernier mot sont les miens.',
 	},
 };
 const ft = FOOTER_LABELS[locale] ?? FOOTER_LABELS.en;
@@ -81,7 +87,7 @@ const ft = FOOTER_LABELS[locale] ?? FOOTER_LABELS.en;
 		</script>
 		<script is:inline define:vars={{ langPathsData: langPaths, currentLocale: locale }}>
 			(function() {
-				var SUPPORTED = ['en', 'cs', 'es', 'de', 'pt'];
+				var SUPPORTED = ['en', 'cs', 'es', 'de', 'pt', 'fr'];
 				var saved = localStorage.getItem('port_lang');
 				var target;
 				if (!saved || saved === 'auto') {
@@ -241,7 +247,7 @@ const ft = FOOTER_LABELS[locale] ?? FOOTER_LABELS.en;
 					var loc = opt.getAttribute('data-locale');
 					localStorage.setItem('port_lang', loc);
 					if (loc === 'auto') {
-						var SUPPORTED = ['en', 'cs', 'es', 'de', 'pt'];
+						var SUPPORTED = ['en', 'cs', 'es', 'de', 'pt', 'fr'];
 						var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || 'en'];
 						var target = 'en';
 						for (var i = 0; i < langs.length; i++) {

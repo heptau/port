@@ -5,7 +5,7 @@ import { getCollection } from 'astro:content';
 import { isPublished } from '../../utils/published';
 
 export async function getStaticPaths() {
-	const locales = ['cs', 'es', 'de', 'pt'];
+	const locales = ['cs', 'es', 'de', 'pt', 'fr'];
 	return locales.map(locale => ({ params: { locale }, props: { locale } }));
 }
 
@@ -19,6 +19,7 @@ const labels: Record<string, { home: string; blog: string; latest: string; desc:
 	es: { home: 'Inicio', blog: 'Blog', latest: 'Últimos artículos', desc: 'El blog de Zbyněk Vanžura — ideas prácticas de más de 20 años de experiencia, principalmente sobre PostgreSQL, desarrollo de software e IA, pero también de vez en cuando sobre otros temas que merecen reflexión.', more: 'Ver todos los artículos →' },
 	de: { home: 'Start', blog: 'Blog', latest: 'Neueste Beiträge', desc: 'Zbyněk Vanžuras Blog — praktische Einblicke aus mehr als 20 Jahren Erfahrung, hauptsächlich über PostgreSQL, Softwareentwicklung und KI, aber gelegentlich auch über andere Themen, die zum Nachdenken anregen.', more: 'Alle Beiträge anzeigen →' },
 	pt: { home: 'Início', blog: 'Blog', latest: 'Artigos recentes', desc: 'O blog de Zbyněk Vanžura — insights práticos de mais de 20 anos de experiência, principalmente sobre PostgreSQL, desenvolvimento de software e IA, mas ocasionalmente também sobre outros temas que merecem reflexão.', more: 'Ver todos os artigos →' },
+	fr: { home: 'Accueil', blog: 'Blog', latest: 'Derniers articles', desc: 'Le blog de Zbyněk Vanžura — des enseignements pratiques tirés de plus de 20 ans d’expérience, surtout autour de PostgreSQL, du développement logiciel et de l’IA, mais aussi, à l’occasion, d’autres sujets qui méritent réflexion.', more: 'Voir tous les articles →' },
 };
 
 const t = labels[locale] ?? labels.cs;

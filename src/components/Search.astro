@@ -5,6 +5,7 @@ const SEARCH_LABELS: Record<string, string> = {
 	es: 'Buscar…',
 	de: 'Suchen…',
 	pt: 'Pesquisar…',
+	fr: 'Rechercher…',
 };
 const locale = Astro.props.locale as string || 'en';
 const placeholder = SEARCH_LABELS[locale] ?? SEARCH_LABELS.en;

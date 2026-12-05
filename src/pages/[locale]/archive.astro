@@ -6,7 +6,7 @@ import { getCollection } from 'astro:content';
 import { isPublished } from '../../utils/published';
 
 export async function getStaticPaths() {
-	const locales = ['cs', 'es', 'de', 'pt'];
+	const locales = ['cs', 'es', 'de', 'pt', 'fr'];
 	return locales.map(locale => ({ params: { locale }, props: { locale } }));
 }
 
@@ -20,9 +20,10 @@ const ARCHIVE_LABELS: Record<string, string> = {
 	es: 'Archivo',
 	de: 'Archiv',
 	pt: 'Arquivo',
+	fr: 'Archives',
 };
 
-const langProps = { enPath: '/archive', csPath: '/cs/archive', esPath: '/es/archive', dePath: '/de/archive', ptPath: '/pt/archive' };
+const langProps = { enPath: '/archive', csPath: '/cs/archive', esPath: '/es/archive', dePath: '/de/archive', ptPath: '/pt/archive', frPath: '/fr/archive' };
 const archiveLabel = ARCHIVE_LABELS[locale as string] ?? 'Archive';
 ---
 

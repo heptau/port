@@ -7,7 +7,7 @@ export const collections = {
     schema: z.object({
       title: z.string(),
       description: z.string(),
-      locale: z.enum(['en', 'cs', 'es', 'de', 'pt']),
+      locale: z.enum(['en', 'cs', 'es', 'de', 'pt', 'fr']),
       categories: z.array(z.enum(['AI', 'PostgreSQL', 'Software Engineering', 'Standards & Society'])),
       date: z.date(),
       tags: z.array(z.string()).optional(),

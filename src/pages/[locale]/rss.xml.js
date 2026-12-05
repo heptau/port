@@ -7,6 +7,7 @@ const LOCALE_LABELS = {
 	es: { title: 'port.80.cz — Español', lang: 'es' },
 	de: { title: 'port.80.cz — Deutsch', lang: 'de' },
 	pt: { title: 'port.80.cz — Português', lang: 'pt' },
+	fr: { title: 'port.80.cz — Français', lang: 'fr' },
 };
 
 export async function getStaticPaths() {

@@ -10,10 +10,11 @@ const TAG_LABELS: Record<string, string> = {
 	es: 'Etiqueta',
 	de: 'Tag',
 	pt: 'Tag',
+	fr: 'Étiquette',
 };
 
 export async function getStaticPaths() {
-	const locales = ['cs', 'es', 'de', 'pt'];
+	const locales = ['cs', 'es', 'de', 'pt', 'fr'];
 	const pages: { params: { locale: string; tag: string }; props: Record<string, unknown> }[] = [];
 
 	for (const locale of locales) {
@@ -37,9 +38,9 @@ const { locale, tag } = Astro.params as { locale: string; tag: string };
 const posts = await getCollection('blog', ({ data }) => data.locale === locale && isPublished(data) && (data.tags ?? []).includes(tag));
 posts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 
-const langPaths: Record<string, string> = { en: `/tag/${tag}`, cs: '/cs', es: '/es', de: '/de', pt: '/pt' };
+const langPaths: Record<string, string> = { en: `/tag/${tag}`, cs: '/cs', es: '/es', de: '/de', pt: '/pt', fr: '/fr' };
 
-const checkLocales = ['cs', 'es', 'de', 'pt'];
+const checkLocales = ['cs', 'es', 'de', 'pt', 'fr'];
 for (const l of checkLocales) {
 	const tposts = await getCollection('blog', ({ data }) => data.locale === l && isPublished(data) && (data.tags ?? []).includes(tag));
 	if (tposts.length > 0) {
@@ -47,7 +48,7 @@ for (const l of checkLocales) {
 	}
 }
 
-const langProps = { enPath: langPaths.en, csPath: langPaths.cs, esPath: langPaths.es, dePath: langPaths.de, ptPath: langPaths.pt };
+const langProps = { enPath: langPaths.en, csPath: langPaths.cs, esPath: langPaths.es, dePath: langPaths.de, ptPath: langPaths.pt, frPath: langPaths.fr };
 const tagLabel = TAG_LABELS[locale] ?? 'Tag';
 ---
 

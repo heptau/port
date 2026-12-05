@@ -6,7 +6,7 @@ export default defineConfig({
   compressHTML: true,
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'cs', 'es', 'de', 'pt'],
+    locales: ['en', 'cs', 'es', 'de', 'pt', 'fr'],
     routing: {
       prefixDefaultLocale: false,
     },
